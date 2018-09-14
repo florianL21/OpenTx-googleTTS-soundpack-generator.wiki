@@ -5,6 +5,7 @@ For those who have never heard of Linux there is also a very detailed Installati
 ## Features:
 * Fast andy easy conversion from Excel files to OpenTx soundpacks.
 * A colerful user interface with clearly visible and easy to understand error and warning messages.
+* Very googd sounding voices from Google. (I find that Wavenet voices work the best)
 * Automatically converts the output files to mono channel .wav files with a framerate of 32000, so that they can be read by your transmitter.
 * Extremly customizable. Able to use many different voices and Languages.
 * By the use of ssml the voice output can be adjusted into every detail.
