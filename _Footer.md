@@ -5,3 +5,4 @@ Sources and websites used to write these docs:
 * https://cloud.google.com/docs/authentication/production#auth-cloud-implicit-python
 * https://cloud.google.com/text-to-speech/docs/ssml
 * https://www.win-rar.com/
+* https://cloud.google.com/text-to-speech/docs/voices
